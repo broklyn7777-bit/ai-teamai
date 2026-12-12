@@ -1,8 +1,8 @@
 username: broklyn7777-bit
-updatedAt: 2026-12-12T02:07:10.497Z
+updatedAt: 2026-12-12T02:07:27.628Z
 skills: {}
 interventions:
-  sessions: 4
+  sessions: 5
   interrupt: 0
   toolReject: 0
   correction: 0
@@ -58,3 +58,9 @@ unattended:
       cacheReadTokens: 0
       cacheEligibleInputTokens: 42669
       priceVersion: litellm-2026-10-31-b264711
+attended:
+  interventions:
+    sessions: 1
+    interrupt: 0
+    toolReject: 0
+    correction: 0
