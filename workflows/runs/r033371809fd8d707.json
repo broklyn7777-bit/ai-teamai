@@ -3,14 +3,101 @@
   "run": "r033371809fd8d707",
   "workflow": "teamai-share-learnings",
   "sourceHash": "9d4cd10f7e7c374fcfcf102e79a59d9d86eb7bdfd208e417d2286ff5de614e5e",
-  "phase": "start",
+  "phase": "end",
   "runMode": "attended",
   "origin": {
     "source": "default",
     "teamaiVersion": "0.31.0"
   },
-  "status": "running",
+  "status": "succeeded",
   "startedAt": "2026-12-12T05:06:43.146Z",
   "username": "broklyn7777-bit",
-  "publishedAt": "2026-12-12T05:06:43.204Z"
+  "publishedAt": "2026-12-12T05:09:10.246Z",
+  "driver": {
+    "kind": "skill"
+  },
+  "endedAt": "2026-12-12T05:09:10.243Z",
+  "retainedUntil": "2026-12-26T05:09:10.243Z",
+  "durationMs": 147097,
+  "steps": [
+    {
+      "step": "learning",
+      "pass": 1,
+      "tool": "claude",
+      "outcome": "success",
+      "runMode": "attended"
+    },
+    {
+      "step": "approve",
+      "answer": {
+        "choice": "yes",
+        "channel": "driver",
+        "agent": true
+      },
+      "pass": 1,
+      "outcome": "success"
+    },
+    {
+      "step": "contribute",
+      "pass": 1,
+      "outcome": "success"
+    },
+    {
+      "step": "contribute[0]",
+      "pass": 1,
+      "outcome": "success",
+      "runMode": "attended",
+      "outcomes": [
+        {
+          "kind": "learning",
+          "id": "craft-anything-调查收尾-core-unknown-edit-的正确参数-2026-12-12-px9g1d"
+        }
+      ]
+    },
+    {
+      "step": "contribute[1]",
+      "pass": 1,
+      "outcome": "success",
+      "runMode": "attended",
+      "outcomes": [
+        {
+          "kind": "learning",
+          "id": "egui-eframe-0-30-升级后的-api-差异速查-2026-12-12-vs3yad"
+        }
+      ]
+    },
+    {
+      "step": "contribute[2]",
+      "pass": 1,
+      "outcome": "success",
+      "runMode": "attended",
+      "outcomes": [
+        {
+          "kind": "learning",
+          "id": "无-pil-环境用纯-python-验证-png-像素-2026-12-12-8u2hal"
+        }
+      ]
+    },
+    {
+      "step": "share-session",
+      "pass": 1,
+      "outcome": "success"
+    },
+    {
+      "step": "share-session.publish",
+      "pass": 1
+    },
+    {
+      "step": "share-session.score",
+      "pass": 1
+    }
+  ],
+  "stepCounts": {
+    "total": 9,
+    "succeeded": 7,
+    "failed": 0,
+    "skipped": 2,
+    "cancelled": 0
+  },
+  "iterations": 4
 }

@@ -82,3 +82,8 @@ attended:
       cacheReadTokens: 25132416
       cacheEligibleInputTokens: 26110291
       priceVersion: litellm-2026-10-31-b264711
+workflows:
+  runs: 1
+  succeeded: 1
+  failed: 0
+  totalDurationMs: 147097
